@@ -1,0 +1,9 @@
+[Unit]
+Description=Run Simple Machines Forum background tasks
+After=mariadb.service
+
+[Service]
+Type=oneshot
+User=www-data
+ExecStart=/usr/bin/php /var/www/simplemachines/cron.php
+TimeoutStartSec=0

@@ -1,0 +1,10 @@
+[Unit]
+Description=Schedule Simple Machines Forum background tasks
+
+[Timer]
+OnBootSec=15s
+OnUnitInactiveSec=15s
+AccuracySec=1s
+
+[Install]
+WantedBy=timers.target
